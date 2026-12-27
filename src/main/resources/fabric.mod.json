@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "macemaker",
+  "version": "1.0.0",
+  "name": "MaceMaker",
+  "description": "Opens an ominous vault when your chosen item is showing.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.macemaker.MaceMaker"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
